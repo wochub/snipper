@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wochub/snipper/releases/download/v1.4.0/Snipper-Setup-1.4.0-x64.exe"><strong>↓ Download for Windows</strong></a>
+  <a href="https://github.com/wochub/snipper/releases/download/v1.4.1/Snipper-Setup-1.4.1-x64.exe"><strong>↓ Download for Windows</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/wochub/snipper/releases/latest">Release notes</a>
 </p>
@@ -26,7 +26,7 @@ Screenshots use lossless PNG encoding. In Storage settings, optimize saved scree
 
 Run the installer on Windows 11 x64. Setup downloads a pinned FFmpeg package and verifies its SHA-256, so keep your internet connection on during installation. Open Snipper from the Start menu. You can skip the three-step tour or replay it any time from Settings.
 
-Starting with 1.2.0, Snipper checks GitHub for new releases. Use **Check for updates** in General settings or the tray menu to check manually. An available update shows the release notes and verifies the installer before installing it. If you have 1.1.0, download 1.4.0 once to enable update notifications.
+Starting with 1.2.0, Snipper checks GitHub for new releases. Use **Check for updates** in General settings or the tray menu to check manually. An available update shows the release notes and verifies the installer before installing it. If you have 1.1.0, download 1.4.1 once to enable update notifications.
 
 <p align="center">
   <img src="assets/quick-tour.png" alt="Snipper’s first-run quick tour with Skip tour, Back, and Next controls" width="560">
@@ -38,11 +38,11 @@ Exit Snipper from its notification area menu, then open Windows Settings > Apps 
 
 ## Installer details
 
-The 1.4.0 installer is unsigned. The scan reports below cover version 1.2.0. Reports for 1.4.0 have not yet been published.
+The 1.4.1 installer is unsigned. The scan reports below cover version 1.2.0. Reports for 1.4.1 have not yet been published.
 
 SHA-256
 
-`5a418eda8e0998ed053cf4c0293ffb7969f984005cb574d567b9fd65d7a83c1f`
+`8fdc9fb3c2090319666691e296e083717a9a37679e32fd2525071a870338cb52`
 
 ### Download scan reports
 
@@ -51,5 +51,6 @@ SHA-256
 | [Windows x64 installer](https://github.com/wochub/snipper/releases/download/v1.2.0/Snipper-Setup-1.2.0-x64.exe) | [1/67 detections](https://www.virustotal.com/gui/file/facbfff46232cab133e8804dc6e4cb1fcef896eccabdf51219ff96ef673fd445/detection) | [0/12 detections](https://virusscan.jotti.org/en-US/filescanjob/xl96emrw8c) |
 
 VirusTotal’s DeepInstinct engine flagged the installer.
+
 
 
