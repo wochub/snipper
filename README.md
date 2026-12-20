@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wochub/snipper/releases/download/v1.3.0/Snipper-Setup-1.3.0-x64.exe"><strong>↓ Download for Windows</strong></a>
+  <a href="https://github.com/wochub/snipper/releases/download/v1.4.0/Snipper-Setup-1.4.0-x64.exe"><strong>↓ Download for Windows</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/wochub/snipper/releases/latest">Release notes</a>
 </p>
@@ -13,6 +13,8 @@
 | Image | Video | Text |
 | --- | --- | --- |
 | Capture a region, window, or monitor. Mark it up and copy it. | Record your screen with optional audio, then trim the clip. | Select text on your screen and copy it with Windows text recognition. |
+
+Watermarks for new captures are off by default. Enable **Watermark new captures** in Settings > Capture to add “Snipped with” and the full Snipper logo to screenshots, or “Clipped with” and the logo to recordings.
 
 ## Import and compress recordings
 
@@ -24,7 +26,7 @@ Screenshots use lossless PNG encoding. In Storage settings, optimize saved scree
 
 Run the installer on Windows 11 x64. Setup downloads a pinned FFmpeg package and verifies its SHA-256, so keep your internet connection on during installation. Open Snipper from the Start menu. You can skip the three-step tour or replay it any time from Settings.
 
-Starting with 1.2.0, Snipper checks GitHub for new releases. Use **Check for updates** in General settings or the tray menu to check manually. An available update shows the release notes and verifies the installer before installing it. If you have 1.1.0, download 1.3.0 once to enable update notifications.
+Starting with 1.2.0, Snipper checks GitHub for new releases. Use **Check for updates** in General settings or the tray menu to check manually. An available update shows the release notes and verifies the installer before installing it. If you have 1.1.0, download 1.4.0 once to enable update notifications.
 
 <p align="center">
   <img src="assets/quick-tour.png" alt="Snipper’s first-run quick tour with Skip tour, Back, and Next controls" width="560">
@@ -36,11 +38,11 @@ Exit Snipper from its notification area menu, then open Windows Settings > Apps 
 
 ## Installer details
 
-The 1.3.0 installer is unsigned. The scan reports below cover version 1.2.0. Reports for 1.3.0 have not yet been published.
+The 1.4.0 installer is unsigned. The scan reports below cover version 1.2.0. Reports for 1.4.0 have not yet been published.
 
 SHA-256
 
-`abf3dcc57c6cf6d3b17f67194076052053ee442f0dc59fc2895ecaeeb8d8cf8b`
+`5a418eda8e0998ed053cf4c0293ffb7969f984005cb574d567b9fd65d7a83c1f`
 
 ### Download scan reports
 
@@ -49,4 +51,5 @@ SHA-256
 | [Windows x64 installer](https://github.com/wochub/snipper/releases/download/v1.2.0/Snipper-Setup-1.2.0-x64.exe) | [1/67 detections](https://www.virustotal.com/gui/file/facbfff46232cab133e8804dc6e4cb1fcef896eccabdf51219ff96ef673fd445/detection) | [0/12 detections](https://virusscan.jotti.org/en-US/filescanjob/xl96emrw8c) |
 
 VirusTotal’s DeepInstinct engine flagged the installer.
+
 
